@@ -142,6 +142,12 @@ export function buildProxyGroups({
             proxies: defaultProxies,
         },
         {
+            name: PROXY_GROUPS.NINTENDO,
+            icon: `${CDN_URL}/gh/Koolson/Qure@master/IconSet/Color/Nintendo.png`,
+            type: "select",
+            proxies: defaultProxies,
+        },
+        {
             name: PROXY_GROUPS.XBOX,
             icon: `${CDN_URL}/gh/Koolson/Qure@master/IconSet/Color/Xbox.png`,
             type: "select",

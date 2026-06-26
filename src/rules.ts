@@ -16,6 +16,7 @@ const baseRules = [
     `GEOSITE,telegram,${PROXY_GROUPS.TELEGRAM}`,
     `GEOIP,telegram,${PROXY_GROUPS.TELEGRAM},no-resolve`,
     `GEOSITE,xbox,${PROXY_GROUPS.XBOX}`,
+    `GEOSITE,nintendo,${PROXY_GROUPS.Nintendo}`,
     `GEOSITE,github,${PROXY_GROUPS.GITHUB}`,
     `GEOSITE,netflix,${PROXY_GROUPS.NETFLIX}`,
     `GEOSITE,twitch,${PROXY_GROUPS.TWITCH}`,

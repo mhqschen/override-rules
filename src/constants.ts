@@ -26,6 +26,7 @@ export const PROXY_GROUPS = {
     BILIBILI: "哔哩哔哩",
     BAHAMUT: "巴哈姆特",
     XBOX: "Xbox",
+    NINTENDO: "Nintendo",
     GITHUB: "Github",
     YOUTUBE: "Youtube",
     NETFLIX: "Netflix",
