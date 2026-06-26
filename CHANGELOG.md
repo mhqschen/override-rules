@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.6](https://github.com/powerfullz/override-rules/compare/src-v2.5.5...src-v2.5.6) (2026-06-26)
+
+
+### Other
+
+- Add Nintendo ([d3c08f0](https://github.com/powerfullz/override-rules/commit/d3c08f07c6a044afe0dd2271e6d57e280814e8bd))
+- Add Nintendo ([1a626d5](https://github.com/powerfullz/override-rules/commit/1a626d5f372f3a436221a174f60e1e8fd34b3549))
 ## [2.5.5](https://github.com/powerfullz/override-rules/compare/...src-v2.5.5) (2026-06-26)
 
 
