@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.5.7](https://github.com/powerfullz/override-rules/compare/src-v2.5.6...src-v2.5.7) (2026-07-02)
+
+
+### Other
+
+- Add cfnew ([25a37b8](https://github.com/powerfullz/override-rules/commit/25a37b8d8859017ebd63f09dafabbe0e7dc2983c))
 ## [2.5.6](https://github.com/powerfullz/override-rules/compare/src-v2.5.5...src-v2.5.6) (2026-06-26)
 
 
