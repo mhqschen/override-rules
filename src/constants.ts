@@ -51,6 +51,11 @@ export const PROXY_GROUPS = {
  * `pattern` 是用于匹配节点名称的正则字符串；`icon` 为策略组图标 URL。
  */
 export const countriesMeta: Record<string, CountryMeta> = {
+    cfnew: {
+        weight: 10,
+        pattern: "MB-0",
+        icon: `${CDN_URL}/gh/Koolson/Qure@master/IconSet/Color/United_States.png`,
+    },
     香港: {
         weight: 10,
         pattern:
