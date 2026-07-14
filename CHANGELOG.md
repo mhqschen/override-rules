@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.5.8](https://github.com/powerfullz/override-rules/compare/src-v2.5.7...src-v2.5.8) (2026-07-14)
+
+
+### Other
+
+- Add cfne国 ([14a8f1e](https://github.com/powerfullz/override-rules/commit/14a8f1e3bf148d8d73cd3117572c252bc3ac7711))
 ## [2.5.7](https://github.com/powerfullz/override-rules/compare/src-v2.5.6...src-v2.5.7) (2026-07-02)
 
 
